@@ -11,6 +11,12 @@ UHF RFID tag design and characterization in the European band (~866 MHz): passiv
 </tr>
 </table>
 
+### Building a UHF RFID tag prototype
+
+https://github.com/user-attachments/assets/ae208850-c6e4-458e-b5d1-08399b0cfabf
+
+<sub>Hand-soldering a UHF RFID tag at the lab bench under a head-mounted magnifier. [▶ Video file (MP4)](Media/rfid_tag_soldering_synthwave.mp4)</sub>
+
 ## Gallery
 
 ### Antenna impedance measurement
