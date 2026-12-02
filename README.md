@@ -9,13 +9,10 @@ UHF RFID tag design and characterization in the European band (~866 MHz): passiv
 <td align="center" width="50%"><a href="Media/semi_passive_tag_operation.mp4"><img src="Media/semi_passive_tag_operation.gif" width="300" alt="Semi-passive operation of a UHF RFID tag in the lab"></a><br><b>Semi-passive operation of an RFID tag</b><br><sub>Lab test of a semi-passive UHF RFID tag: the tag chip is assisted by a DC supply, which boosts its sensitivity compared with passive mode, while the reads are logged on the PC (GIF at 2× speed).</sub><br><sub><a href="Media/semi_passive_tag_operation.mp4">▶ Full video with sound (MP4)</a></sub></td>
 <td align="center" width="50%"><a href="Media/pv_semi_passive_tag_in_situ.mp4"><img src="Media/pv_semi_passive_tag_in_situ.gif" width="300" alt="In-situ characterization of a semi-passive tag powered by a PV cell"></a><br><b>In-situ characterization of a PV-powered semi-passive tag</b><br><sub>Outdoor test of a battery-free semi-passive tag powered by a photovoltaic cell, placed at a distance from the reader antenna and read with Impinj reader software (GIF at 2× speed).</sub><br><sub><a href="Media/pv_semi_passive_tag_in_situ.mp4">▶ Full video with sound (MP4)</a></sub></td>
 </tr>
+<tr>
+<td align="center" colspan="2"><a href="Media/rfid_tag_soldering_synthwave.mp4"><img src="Media/rfid_tag_soldering.gif" width="240" alt="Hand-soldering a UHF RFID tag prototype in the lab"></a><br><b>Building a UHF RFID tag prototype</b><br><sub>Hand-soldering a UHF RFID tag at the lab bench under a head-mounted magnifier (GIF at 2× speed).</sub><br><sub><a href="Media/rfid_tag_soldering_synthwave.mp4">▶ Full video with soundtrack (MP4)</a></sub></td>
+</tr>
 </table>
-
-### Building a UHF RFID tag prototype
-
-https://github.com/user-attachments/assets/ae208850-c6e4-458e-b5d1-08399b0cfabf
-
-<sub>Hand-soldering a UHF RFID tag at the lab bench under a head-mounted magnifier. [▶ Video file (MP4)](Media/rfid_tag_soldering_synthwave.mp4)</sub>
 
 ## Gallery
 
